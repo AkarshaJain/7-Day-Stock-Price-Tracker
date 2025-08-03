@@ -1,0 +1,49 @@
+title: "📈 7-Day Stock Price Tracker"
+description: >
+  A lightweight, interactive web application built using Streamlit that allows users to view the past 7 days of stock price data for any valid symbol (e.g., AAPL, GOOGL, TSLA), using the Twelve Data API.
+
+features:
+  - "🔎 Enter any stock symbol and instantly fetch data"
+  - "📊 Interactive candlestick chart to visualize 7-day price trends"
+  - "📈 Display of daily metrics: current price, high, low, volume"
+  - "📋 Clean, sortable data table of raw stock prices"
+  - "⏳ Loading spinners and basic input validation"
+  - "⚠️ Error handling for invalid symbols and network/API failures"
+  - "🌐 Runs on Replit or locally via streamlit run"
+
+tech_stack:
+  frontend_framework: "Streamlit"
+  data_source: "Twelve Data API"
+  data_handling: 
+    - "pandas"
+    - "requests"
+  visualization: 
+    - "plotly.graph_objects"
+    - "plotly.express"
+  environment_config: "os.environ for API key management"
+
+getting_started_locally:
+  steps:
+    - "Clone the repository:"
+    - "git clone https://github.com/your-username/stock-price-tracker.git"
+    - "cd stock-price-tracker"
+    - "Install dependencies:"
+    - "pip install streamlit requests pandas plotly"
+    - "Set your Twelve Data API key (optional):"
+    - "export TWELVE_DATA_API_KEY=your_api_key_here"
+    - "Run the app:"
+    - "streamlit run app.py"
+
+environment_notes:
+  - "This app uses the demo API key by default."
+  - "For full access and consistent results, sign up at twelvedata.com and set your own key via TWELVE_DATA_API_KEY."
+
+example_use:
+  - "Enter a stock symbol like AAPL"
+  - "View the interactive candlestick chart"
+  - "Monitor daily metrics like price changes and volume"
+  - "Explore the clean data table"
+
+license_and_credits:
+  - "Data provided by Twelve Data"
+  - "Built with open-source Python libraries"
